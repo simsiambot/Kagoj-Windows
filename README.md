@@ -27,13 +27,12 @@ Designed with a cozy Windows XP retro-aesthetic, Kagoj sits silently over your d
 ## Development & Compiling
 Kagoj is built using **.NET 8** and **WPF**. 
 
+We have provided a bundled build script so you don't even need to install the .NET SDK manually to compile the app.
+
 To compile the source code yourself:
-1.  Open a terminal inside the project directory.
-2.  Run the publish command:
-    ```bash
-    dotnet publish -c Release -r win-x64 --self-contained false -p:PublishSingleFile=true
-    ```
-3.  Retrieve the single executable file from `bin\Release\net8.0-windows\win-x64\publish\`.
+1.  Double-click the `build.bat` script in the project directory.
+2.  The script will automatically download a portable .NET SDK and build the project for you.
+3.  Retrieve the single self-contained executable file from the newly created `publish` folder.
 
 ---
 
