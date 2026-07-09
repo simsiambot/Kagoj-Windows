@@ -21,3 +21,8 @@ bld/
 
 # Visual Studio 2015/2017 cache
 .vs/
+
+# Build scripts artifacts
+.dotnet/
+publish/
+dotnet-install.ps1
