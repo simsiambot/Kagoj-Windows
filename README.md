@@ -16,12 +16,11 @@ Designed with a cozy Windows XP retro-aesthetic, Kagoj sits silently over your d
 ---
 
 ## How to Use
-1.  Download the latest release zip (`Kagoj_Final.zip`).
-2.  Double-click `Kagoj_v1.1.exe` to run.
-3.  Adjust the **Opacity**, **Grain**, **Contrast**, and **Night Sight** sliders to your preference.
-4.  Toggle **Run on Startup** if you want Kagoj to launch automatically when Windows boots.
-5.  Click the red **X** to close the settings window (the grain stays active!).
-6.  To quit the app completely, right-click the origami crane tray icon near your clock and select **Exit**.
+1.  Double-click `Kagoj_v1.1.exe` to run.
+2.  Adjust the **Opacity**, **Grain**, **Contrast**, and **Night Sight** sliders to your preference.
+3.  Toggle **Run on Startup** if you want Kagoj to launch automatically when Windows boots.
+4.  Click the red **X** to close the settings window (the grain stays active!).
+5.  To quit the app completely, right-click the origami crane tray icon near your clock and select **Exit**.
 
 ---
 
